@@ -1,10 +1,16 @@
 {
-  "latest": "1.3.4",
-  "releaseDate": "2026-12-15",
-  "downloadUrl": "https://github.com/spsocial/PD-Broadcast/releases/download/v1.3.4/PD-Broadcast-v1.3.4-protected.zip",
-  "changelog": "🛡️ เพจโดนจำกัดแล้วหยุดส่งทันที ไม่ส่งซ้ำ นับยอดตรงจริง (ครบ/บางส่วน/ไม่ทราบผล), 👤 แทรกชื่อลูกค้า/ชื่อเพจในข้อความได้ พร้อมตัวอย่าง, 🔀 ข้อความสุ่มใช้ได้จริง, ⏰ ตั้งเวลาไม่พลาดกลายเป็นส่งทันที, 💬 LINE เลือกบัญชี/จำนวนถูกต้อง, ⚙️ เพดานส่งต่อวัน (ปิดไว้ตั้งต้น) + โหมดระวังพิเศษ",
+  "latest": "1.3.5",
+  "releaseDate": "2026-12-17",
+  "downloadUrl": "https://github.com/spsocial/PD-Broadcast/releases/download/v1.3.5/PD-Broadcast-v1.3.5-protected.zip",
+  "changelog": "🔁 ส่งยาวหลายหมื่นแชทไม่หยุดกลางทางแล้ว: Facebook ตัดเซสชันระหว่างส่ง แอปพักตามที่ FB กำหนด เชื่อมต่อใหม่แล้วส่งคนที่เหลือต่อเอง (คนที่ส่งไปแล้วไม่ส่งซ้ำ)",
   "required": false,
   "versions": [
+    {
+      "version": "1.3.5",
+      "date": "2026-12-17",
+      "changelog": "🔁 ส่งยาวหลายหมื่นแชทไม่หยุดกลางทางแล้ว: Facebook ตัดเซสชันระหว่างส่ง แอปพักตามที่ FB กำหนด เชื่อมต่อใหม่แล้วส่งคนที่เหลือต่อเอง (คนที่ส่งไปแล้วไม่ส่งซ้ำ)",
+      "downloadUrl": "https://github.com/spsocial/PD-Broadcast/releases/download/v1.3.5/PD-Broadcast-v1.3.5-protected.zip"
+    },
     {
       "version": "1.3.4",
       "date": "2026-12-15",
